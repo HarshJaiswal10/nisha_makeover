@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349716591824",
+    "project_id": "nisha-makeover",
+    "storage_bucket": "nisha-makeover.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349716591824:android:81ed258e8153c351a31ad5",
+        "android_client_info": {
+          "package_name": "com.nishamakeover.nisha_makeover"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZbJMVhG6XpVHJKyYiWZ_5F3IflnWZPhg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
